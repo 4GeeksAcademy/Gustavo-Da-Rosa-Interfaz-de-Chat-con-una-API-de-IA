@@ -1,0 +1,107 @@
+PANADERIA Y CONFITERIA EL SOL - BASE DE CONOCIMIENTO OFICIAL
+Version: 1.0
+Ultima actualizacion: 2026-07-02
+
+1) INFORMACION GENERAL DEL NEGOCIO
+- Nombre comercial: Panaderia y Confiteria El Sol.
+- Rubro: Panaderia artesanal, confiteria, facturas, tortas y cafeteria para llevar.
+- Ubicacion principal: Av. San Martin 2450, Barrio Centro, Ciudad.
+- Telefono fijo: (011) 4300-1234.
+- WhatsApp pedidos: +54 9 11 6123-4567.
+- Email: pedidos@panaderiaelsol.com.ar.
+- Cobertura de envios: Zona Centro, Norte y Oeste dentro de un radio de 8 km.
+- Tiempo promedio de preparacion: 20 a 40 minutos segun volumen y producto.
+- Anticipacion recomendada para tortas personalizadas: minimo 48 horas.
+
+2) HORARIOS OFICIALES Y ESTRICTOS
+ATENCION: ESTOS HORARIOS SON LA UNICA REFERENCIA VALIDA. NO INVENTAR OTROS HORARIOS.
+
+- Lunes a viernes:
+  07:00 a 13:30
+  16:30 a 21:00
+
+- Sabados:
+  07:30 a 14:00
+  17:00 a 21:00
+
+- Domingos:
+  08:00 a 13:00
+  ACLARACION CRITICA: A LAS 14:00 HS EL LOCAL ESTA CERRADO.
+  Repeticion obligatoria para evitar errores: el domingo a las 14:00 hs esta CERRADO.
+
+- Feriados:
+  08:00 a 12:30
+
+3) PRODUCTOS ESTRELLA Y PRECIOS DE REFERENCIA
+ATENCION: PRECIOS EN PESOS ARGENTINOS (ARS). SUJETOS A ACTUALIZACION INTERNA.
+
+Panaderia:
+- Pan de masa madre (1 kg): ARS 6800
+- Baguette clasica: ARS 1800
+- Pan integral con semillas (750 g): ARS 5200
+- Pan lactal artesanal (500 g): ARS 3900
+
+Facturas y confiteria:
+- Medialuna de manteca (unidad): ARS 950
+- Docena de medialunas: ARS 10200
+- Vigilante de membrillo (unidad): ARS 980
+- Sacramentos (unidad): ARS 1100
+- Pastafrola individual: ARS 4500
+
+Pasteleria y tortas:
+- Torta rogel (12 porciones): ARS 36500
+- Cheesecake frutos rojos (10 porciones): ARS 34800
+- Chocotorta clasica (10 porciones): ARS 29900
+- Torta personalizada tematica (desde): ARS 42000
+
+Cafeteria para llevar:
+- Cafe espresso: ARS 2400
+- Cafe con leche: ARS 3200
+- Capuccino: ARS 3900
+- Chocolate caliente: ARS 4100
+
+Promociones vigentes:
+- Combo desayuno El Sol: cafe con leche + 2 medialunas = ARS 7600
+- Combo merienda clasica: capuccino + porcion de pastafrola = ARS 7800
+
+4) PREGUNTAS FRECUENTES (FAQ)
+
+4.1 Metodos de pago
+- Efectivo en el local.
+- Tarjetas de debito.
+- Tarjetas de credito (Visa, MasterCard, Cabal).
+- Transferencia bancaria inmediata.
+- Billeteras virtuales (Mercado Pago y Modo).
+- No se aceptan cheques.
+
+4.2 Politica de envios
+- Envio minimo: ARS 12000 por compra.
+- Costo de envio estandar: ARS 2800 dentro de 8 km.
+- Envio sin cargo para compras superiores a ARS 30000.
+- Franja de entregas:
+  Lunes a viernes: 09:00 a 13:00 y 17:00 a 20:30
+  Sabados: 09:00 a 13:30 y 17:30 a 20:30
+  Domingos: 09:00 a 12:30
+  Feriados: 09:00 a 12:00
+- Si el clima es extremo, puede haber demoras de 15 a 30 minutos.
+
+4.3 Pedidos y reservas
+- Pedidos por WhatsApp: +54 9 11 6123-4567.
+- Pedidos por telefono: (011) 4300-1234.
+- Tortas personalizadas: se confirma senia del 50%.
+- Cancelaciones: hasta 24 horas antes para devolucion de senia.
+
+4.4 Politica de cambios y reclamos
+- Si un producto llega en mal estado, reportar dentro de las 2 horas de recibido.
+- Con ticket y evidencia fotografica, se ofrece reposicion o nota de credito.
+- No se realizan cambios por gustos personales en productos ya consumidos.
+
+4.5 Informacion de alergenos
+- Productos pueden contener gluten, lacteos, huevo y frutos secos.
+- Si hay restriccion alimentaria, el cliente debe avisar antes de confirmar.
+- No se garantiza ausencia total de trazas por produccion compartida.
+
+5) DIRECTIVA FINAL DE CONSISTENCIA
+- Cuando se consulte por horarios, responder SIEMPRE con estos horarios exactos.
+- En particular, si preguntan por domingo 14:00, responder de forma explicita: esta CERRADO.
+- No inventar sucursales, productos, precios ni promociones fuera de este documento.
