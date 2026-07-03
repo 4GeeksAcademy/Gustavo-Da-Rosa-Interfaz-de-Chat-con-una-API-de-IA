@@ -1,107 +1,118 @@
-PANADERIA Y CONFITERIA EL SOL - BASE DE CONOCIMIENTO OFICIAL
+NEXUS GAMING - BASE DE CONOCIMIENTO OFICIAL
 Version: 1.0
-Ultima actualizacion: 2026-07-02
+Ultima actualizacion: 2026-07-03
 
 1) INFORMACION GENERAL DEL NEGOCIO
-- Nombre comercial: Panaderia y Confiteria El Sol.
-- Rubro: Panaderia artesanal, confiteria, facturas, tortas y cafeteria para llevar.
-- Ubicacion principal: Av. San Martin 2450, Barrio Centro, Ciudad.
-- Telefono fijo: (011) 4300-1234.
-- WhatsApp pedidos: +54 9 11 6123-4567.
-- Email: pedidos@panaderiaelsol.com.ar.
-- Cobertura de envios: Zona Centro, Norte y Oeste dentro de un radio de 8 km.
-- Tiempo promedio de preparacion: 20 a 40 minutos segun volumen y producto.
-- Anticipacion recomendada para tortas personalizadas: minimo 48 horas.
+- Nombre comercial: Nexus Gaming.
+- Rubro: Informatica, hardware gaming, armado de PC personalizadas, perifericos y soporte tecnico especializado.
+- Ubicacion principal: Av. Tecnologica 742, Distrito Digital, Ciudad Ficticia.
+- Showroom y retiro: Planta baja, local 3.
+- Telefono fijo: (011) 5277-4400.
+- WhatsApp ventas: +54 9 11 8456-2201.
+- Email comercial: ventas@nexusgaming.com.
+- Email soporte: soporte@nexusgaming.com.
+- Cobertura de envios: Capital, Gran Buenos Aires y despachos al interior del pais por transporte asegurado.
+- Especialidad: armado de PCs gamer, upgrade de equipos, configuraciones RTX y estaciones de streaming.
+- Tiempo estimado de armado de una PC personalizada: 24 a 72 horas habiles segun disponibilidad de piezas y pruebas.
 
-2) HORARIOS OFICIALES Y ESTRICTOS
+2) HORARIOS OFICIALES Y ESTRICTOS DE ATENCION
 ATENCION: ESTOS HORARIOS SON LA UNICA REFERENCIA VALIDA. NO INVENTAR OTROS HORARIOS.
 
-- Lunes a viernes:
-  07:00 a 13:30
-  16:30 a 21:00
+- Lunes a Viernes:
+  09:00 a 13:30 hs
+  16:00 a 20:00 hs
 
 - Sabados:
-  07:30 a 14:00
-  17:00 a 21:00
+  10:00 a 14:00 hs
+  16:00 a 19:30 hs
 
 - Domingos:
-  08:00 a 13:00
-  ACLARACION CRITICA: A LAS 14:00 HS EL LOCAL ESTA CERRADO.
+  Abierto UNICAMENTE por la manana de 10:00 a 13:00 hs.
+  ACLARACION CRITICA: A LAS 14:00 HS ESTA ESTRICTAMENTE CERRADO.
   Repeticion obligatoria para evitar errores: el domingo a las 14:00 hs esta CERRADO.
 
 - Feriados:
-  08:00 a 12:30
+  Cerrado por completo.
 
-3) PRODUCTOS ESTRELLA Y PRECIOS DE REFERENCIA
-ATENCION: PRECIOS EN PESOS ARGENTINOS (ARS). SUJETOS A ACTUALIZACION INTERNA.
+3) COMPONENTES Y COMPUTADORAS EN STOCK
+ATENCION: LOS PRECIOS SON DE REFERENCIA Y ESTAN EXPRESADOS EN USD O ARS SEGUN EL PRODUCTO.
+ATENCION: NO INVENTAR STOCK DE PRODUCTOS QUE NO APAREZCAN EN ESTE DOCUMENTO.
 
-Panaderia:
-- Pan de masa madre (1 kg): ARS 6800
-- Baguette clasica: ARS 1800
-- Pan integral con semillas (750 g): ARS 5200
-- Pan lactal artesanal (500 g): ARS 3900
+Procesadores:
+- AMD Ryzen 5 7600: USD 245
+- AMD Ryzen 7 7800X3D: USD 469
+- Intel Core i5-14600KF: USD 355
+- Intel Core i7-14700K: USD 525
 
-Facturas y confiteria:
-- Medialuna de manteca (unidad): ARS 950
-- Docena de medialunas: ARS 10200
-- Vigilante de membrillo (unidad): ARS 980
-- Sacramentos (unidad): ARS 1100
-- Pastafrola individual: ARS 4500
+Tarjetas Graficas RTX:
+- NVIDIA GeForce RTX 4060 8 GB: USD 389
+- NVIDIA GeForce RTX 4070 Super 12 GB: USD 729
+- NVIDIA GeForce RTX 4080 Super 16 GB: USD 1260
+- NVIDIA GeForce RTX 4090 24 GB: USD 2190
 
-Pasteleria y tortas:
-- Torta rogel (12 porciones): ARS 36500
-- Cheesecake frutos rojos (10 porciones): ARS 34800
-- Chocotorta clasica (10 porciones): ARS 29900
-- Torta personalizada tematica (desde): ARS 42000
+Computadoras Armadas "Ready to Play":
+- Ready to Play Starter: Ryzen 5 7600 + RTX 4060 + 16 GB RAM + SSD 1 TB = USD 1299
+- Ready to Play Arena: Ryzen 7 7800X3D + RTX 4070 Super + 32 GB RAM + SSD 1 TB = USD 2099
+- Ready to Play Ultra: Intel Core i7-14700K + RTX 4080 Super + 32 GB RAM + SSD 2 TB = USD 2990
+- Ready to Play Titan Stream: Ryzen 9 7900X + RTX 4090 + 64 GB RAM + SSD 2 TB = USD 4590
 
-Cafeteria para llevar:
-- Cafe espresso: ARS 2400
-- Cafe con leche: ARS 3200
-- Capuccino: ARS 3900
-- Chocolate caliente: ARS 4100
+Perifericos:
+- Teclado mecanico Nexus K70 RGB: ARS 149000
+- Teclado mecanico TKL Phantom Switch Red: ARS 132000
+- Mouse gamer Nexus Pulse X: ARS 89000
+- Mouse gamer ultraliviano Velocity Pro: ARS 119000
+- Auriculares gaming Orbit 7.1: ARS 174000
+- Mousepad XL Control Surface: ARS 42000
 
-Promociones vigentes:
-- Combo desayuno El Sol: cafe con leche + 2 medialunas = ARS 7600
-- Combo merienda clasica: capuccino + porcion de pastafrola = ARS 7800
+Servicios y upgrades:
+- Diagnostico tecnico basico: ARS 28000
+- Instalacion de cooler liquido AIO: ARS 45000
+- Upgrade de RAM o SSD: ARS 22000
+- Limpieza completa y recambio de pasta termica: ARS 39000
 
-4) PREGUNTAS FRECUENTES (FAQ)
+4) POLITICAS DE ARMADO Y GARANTIA
+- Los equipos armados por Nexus Gaming tienen 12 meses de garantia oficial sobre el servicio de armado.
+- La garantia de cada componente individual depende adicionalmente del fabricante y su politica oficial.
+- Antes de entregar una PC armada, se realizan pruebas de estabilidad, temperatura y encendido.
+- No se hacen armados en el acto los domingos.
+- Los domingos se reciben consultas, presupuestos y reservas dentro del horario habilitado, pero no se entregan armados express en el momento.
+- Un armado puede demorarse mas si faltan piezas, si el cliente solicita RGB avanzado, cable management premium o pruebas adicionales de streaming.
 
-4.1 Metodos de pago
+5) PREGUNTAS FRECUENTES (FAQ)
+
+5.1 Metodos de pago
 - Efectivo en el local.
-- Tarjetas de debito.
-- Tarjetas de credito (Visa, MasterCard, Cabal).
 - Transferencia bancaria inmediata.
-- Billeteras virtuales (Mercado Pago y Modo).
+- Tarjetas de debito.
+- Tarjetas de credito Visa, MasterCard y American Express.
+- Cuotas segun promociones vigentes de la entidad financiera.
+- Billeteras virtuales: Mercado Pago y Modo.
 - No se aceptan cheques.
 
-4.2 Politica de envios
-- Envio minimo: ARS 12000 por compra.
-- Costo de envio estandar: ARS 2800 dentro de 8 km.
-- Envio sin cargo para compras superiores a ARS 30000.
-- Franja de entregas:
-  Lunes a viernes: 09:00 a 13:00 y 17:00 a 20:30
-  Sabados: 09:00 a 13:30 y 17:30 a 20:30
-  Domingos: 09:00 a 12:30
-  Feriados: 09:00 a 12:00
-- Si el clima es extremo, puede haber demoras de 15 a 30 minutos.
+5.2 Politica de envios
+- Envio express en el dia de lunes a sabados para productos con stock confirmado y pago acreditado antes de las 13:00 hs.
+- Los domingos no hay envios express en el dia.
+- Envio programado a todo el pais mediante transporte asegurado para computadoras armadas y componentes de alto valor.
+- Costo de envio urbano estimado: ARS 6500.
+- En compras superiores a USD 1500 o su equivalente en ARS, el envio urbano puede bonificarse segun promocion vigente.
 
-4.3 Pedidos y reservas
-- Pedidos por WhatsApp: +54 9 11 6123-4567.
-- Pedidos por telefono: (011) 4300-1234.
-- Tortas personalizadas: se confirma senia del 50%.
-- Cancelaciones: hasta 24 horas antes para devolucion de senia.
+5.3 Reservas y presupuestos
+- Se pueden reservar componentes por 24 horas con seña previa y confirmacion del asesor.
+- Los presupuestos de PCs personalizadas tienen validez de 48 horas por variacion de stock y tipo de cambio.
+- Para iniciar un armado custom se puede requerir un anticipo del 50%.
 
-4.4 Politica de cambios y reclamos
-- Si un producto llega en mal estado, reportar dentro de las 2 horas de recibido.
-- Con ticket y evidencia fotografica, se ofrece reposicion o nota de credito.
-- No se realizan cambios por gustos personales en productos ya consumidos.
+5.4 Garantias y cambios
+- Si un componente presenta falla de fabrica, se gestiona revision tecnica y RMA segun marca y distribuidor.
+- No se aceptan devoluciones de componentes abiertos si no presentan fallas comprobables.
+- Los reclamos por daños de transporte deben informarse dentro de las 24 horas de recibido el pedido.
 
-4.5 Informacion de alergenos
-- Productos pueden contener gluten, lacteos, huevo y frutos secos.
-- Si hay restriccion alimentaria, el cliente debe avisar antes de confirmar.
-- No se garantiza ausencia total de trazas por produccion compartida.
+5.5 Soporte tecnico
+- Se ofrece asesoramiento para compatibilidad entre motherboard, procesador, RAM, GPU y fuente.
+- Si un cliente consulta por una configuracion, responder solo con la informacion disponible en este documento.
+- Si un producto o servicio no figura aqui, indicar que no esta especificado en la base de conocimiento.
 
-5) DIRECTIVA FINAL DE CONSISTENCIA
+6) DIRECTIVA FINAL DE CONSISTENCIA
 - Cuando se consulte por horarios, responder SIEMPRE con estos horarios exactos.
-- En particular, si preguntan por domingo 14:00, responder de forma explicita: esta CERRADO.
-- No inventar sucursales, productos, precios ni promociones fuera de este documento.
+- En particular, si preguntan por el domingo a las 14:00 hs, responder de forma explicita: esta CERRADO.
+- No inventar stock, productos, precios, sucursales, promociones, tiempos de armado ni politicas fuera de este documento.
+- Si no existe informacion en esta base, decir de forma clara: "No esta especificado en la base de conocimiento oficial de Nexus Gaming".
